@@ -5,7 +5,7 @@
 
 <a href="https://nazrulmornie.my"><img src="assets/hero.svg" width="100%" alt="Welcome to Nazrul's Hub. Explore his engineering work, open-source projects, technology stack and contributions." /></a>
 
-<a href="https://github.com/mohammad-nazrul?tab=repositories"><img src="assets/stats.svg" width="100%" alt="Contributions: 223 (in the last 12 months) · Repositories: 26 (12 original, rest forks) · Publications: 3 (16 citations) · Years on GitHub: 7 (Since 2019)" /></a>
+<a href="https://github.com/mohammad-nazrul?tab=repositories"><img src="assets/stats.svg" width="100%" alt="Contributions: 223 (in the last 12 months) · Repositories: 26 (12 original, rest forks) · Publications: 3 (16 citations) · Years on GitHub: 8 (Since 2019)" /></a>
 
 <a href="https://github.com/mohammad-nazrul"><img src="assets/contributions.svg" width="100%" alt="223 contributions in the last year" /></a>
 
